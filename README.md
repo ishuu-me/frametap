@@ -8,6 +8,10 @@ macOS 15 or later · Apple silicon and Intel · Swift 6
 
 ## Record your first clip
 
+<p align="center">
+  <img src="docs/images/recorder.png" width="530" alt="FrameTap recorder with display, window and area controls, system audio enabled and microphone off">
+</p>
+
 1. Open the DMG and drag **FrameTap** to **Applications**. The app is ad hoc signed and has no Apple notarization, so macOS may block it on first launch. You can also [build it locally](#build-from-source).
 2. Open FrameTap. When prompted, allow it under **System Settings → Privacy & Security → Screen & System Audio Recording**. Relaunch the app if requested.
 3. Choose **Display**, **Window** or **Area**. For a first tutorial, try **Window**, **1080p** and **30 fps**. Leave **Auto zoom & cursor** enabled.
@@ -41,6 +45,10 @@ For private demos, select a window and silence unrelated audio. A browser tab pl
 - **Interrupted recordings** — Fragmented MP4 can preserve completed fragments after a crash. The final seconds may be lost, and a full disk can still prevent saving.
 
 ## Edit a recording
+
+<p align="center">
+  <img src="docs/images/editor.png" width="900" alt="FrameTap editor showing a sample tutorial with three zoom segments, focus controls, trimming and MP4 export">
+</p>
 
 The editor opens automatically after a successful recording unless you turn off **Open editor after recording**. Use **Open editor…** to load an existing MP4.
 
