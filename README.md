@@ -2,7 +2,7 @@
 
 Record your Mac with system sound, then turn clicks into smooth close-ups in the built-in editor. The microphone stays off. Each edit exports to a new MP4, so you can always go back to the original.
 
-**[Download FrameTap 0.3 for Mac](https://github.com/ishuu-me/frametap/releases/download/v0.3/FrameTap-0.3.dmg)** · [All releases](https://github.com/ishuu-me/frametap/releases) · [Build from source](#build-from-source)
+[FrameTap website](https://ishuu.me/frametap/) · **[Download FrameTap 0.3 for Mac](https://github.com/ishuu-me/frametap/releases/download/v0.3/FrameTap-0.3.dmg)** · [All releases](https://github.com/ishuu-me/frametap/releases) · [Build from source](#build-from-source)
 
 macOS 15 or later · Apple silicon and Intel · Swift 6
 
