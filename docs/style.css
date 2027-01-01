@@ -1,0 +1,66 @@
+*{box-sizing:border-box}
+body{margin:auto;width:min(90%,1280px);background:#faf9f5;color:#17181b;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+a,button{color:inherit;text-decoration:none}
+button{background:none;border:0;font:inherit;padding:0;cursor:pointer}
+header,nav,.brand,footer,.version,.download,.switch{display:flex;align-items:center}
+header,footer{justify-content:space-between;padding:24px 0}
+.brand{font-weight:700;font-size:23px;gap:7px;letter-spacing:-1px;margin-left:-4px}
+nav{gap:34px;font-size:15px;font-weight:500}
+nav a:hover,footer a:hover,#showEditor:hover,.version:hover span{text-decoration:underline;text-underline-offset:4px}
+.hero{display:grid;grid-template-columns:49% 51%;align-items:center;padding:28px 0 85px}
+.copy{animation:appear .55s ease-out}
+.version{font-size:14px;gap:10px;width:fit-content;font-weight:550}
+.version span{color:#65666c;border-left:1px solid #ccc;padding-left:12px;font-weight:400}
+i{width:10px;height:10px;border-radius:100%;background:#ee343e;box-shadow:0 0 0 4px #ee343e19;margin-left:4px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(42px,5.34vw,76px);line-height:1.03;letter-spacing:-.048em;margin:30px 0 24px}
+em{font:italic 1.08em/.98 Georgia,serif;color:#334ace;letter-spacing:-.042em}
+p{color:#54555e;text-wrap:pretty}
+.copy p{font-size:clamp(17px,1.44vw,21px);width:88%;max-width:465px;line-height:1.5;letter-spacing:-.02em}
+.download{gap:11px;background:#17181b;color:white;font-weight:600;font-size:17px;border-radius:14px;width:fit-content;padding:16px 24px;margin:32px 0 14px;transition:.2s}
+.download:hover{background:#3046ce;transform:translateY(-2px)}
+small,.install{display:block;font-size:14px;color:#60626a}
+.install,details a{text-decoration:underline;text-underline-offset:3px}
+.install{width:fit-content;padding-top:6px}
+.demo{position:relative;isolation:isolate;overflow:hidden;border-radius:32px;height:clamp(540px,48vw,680px);background:linear-gradient(145deg,#dbecff,#87b0ff 42%,#4156d9 68%,#231e86)}
+.demo:before,.demo:after{content:"";position:absolute;z-index:-1;inset:12% -54% -80% 22%;border-radius:50%;transform:rotate(-36deg);background:linear-gradient(175deg,#eff4ff,#92acff 6%,#415afa 19%,#111578 46%)}
+.demo:after{inset:27% 2% -90% -74%;transform:rotate(36deg);background:linear-gradient(175deg,#d9eeff,#829dff 4%,#394ce0 18%,#151070 45%)}
+.shot{width:100%;height:calc(100% - 78px);display:grid;place-items:center;padding:5%;cursor:zoom-in}
+.shot img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;filter:drop-shadow(0 20px 22px #080e5160);animation:appear .65s ease-out}
+.shot{grid-template:100% / 100%}
+.switch{position:absolute;bottom:25px;left:50%;transform:translateX(-50%);background:#101433b8;color:white;padding:4px;border-radius:40px}
+.switch button{padding:10px 21px;font-size:14px;border-radius:30px;font-weight:550}
+.switch button[aria-pressed=true]{background:white;color:#12131a}
+#guide,#faq,footer{border-top:1px solid #d7d6d1}
+#guide,#faq{padding:75px 0}
+h2{font-size:clamp(34px,3.6vw,52px);letter-spacing:-.055em;line-height:1.08}
+.steps,#faq{display:grid;gap:5%;grid-template-columns:repeat(3,1fr)}
+.steps{margin-top:48px}
+b,#showEditor{color:#334ace;font-weight:600}
+h3{font-size:23px;letter-spacing:-.04em;margin:12px 0 6px}
+kbd{white-space:nowrap;font-family:inherit;color:#17181b}
+#showEditor{padding:12px 0}
+#faq{grid-template-columns:40% 1fr}
+details{border-bottom:1px solid #deddd8}
+summary{cursor:pointer;font-size:18px;letter-spacing:-.02em;font-weight:550;list-style:none;display:flex;justify-content:space-between;gap:15px;padding:19px 0}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+"}
+details[open] summary:after{content:"−"}
+details p{padding-bottom:22px}
+footer{font-size:14px}
+dialog{background:transparent;padding:48px 0 0;border:none;overflow:visible}
+dialog::backdrop{background:#080815df}
+dialog img{display:block;max-width:91vw;max-height:78vh}
+dialog button{position:absolute;right:0;top:0;font-size:28px;color:white;width:44px;height:44px}
+@keyframes appear{from{opacity:0;transform:translateY(10px)}}
+@media(max-width:820px){
+header{padding:16px 0}nav{gap:18px;font-size:14px}.brand{font-size:20px}.brand img{width:38px;height:38px}
+.hero,.steps,#faq{grid-template-columns:1fr;gap:32px}.hero{padding:40px 0 54px}
+.copy{display:flex;align-items:center;text-align:center;flex-direction:column}
+.copy p{width:100%}h1{font-size:clamp(36px,10.65vw,66px);margin:24px 0 18px}
+.download{margin:24px 0 10px}.demo{height:clamp(365px,114vw,600px);border-radius:22px}
+.switch{bottom:16px}.shot{height:calc(100% - 64px)}
+#guide,#faq{padding:46px 0}.steps{margin-top:32px}h3{margin-top:4px}
+}
+@media(max-width:490px){nav a:first-child{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

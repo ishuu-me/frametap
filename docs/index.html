@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FrameTap — Screen recorder and zoom editor for Mac</title>
+<meta name="description" content="Record your Mac with system audio, turn clicks into smooth close-ups and trim your video in FrameTap. Download for macOS 15 or later.">
+<link rel="icon" href="images/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<header>
+<a class="brand" href="#top"><img width="46" height="46" alt="" src="images/icon.png">FrameTap</a>
+<nav><a href="#guide">How it works</a><a href="#faq">FAQ</a><a href="https://github.com/ishuu-me/frametap">GitHub ↗</a></nav>
+</header>
+<main>
+<section class="hero">
+<div class="copy">
+<a class="version" href="https://github.com/ishuu-me/frametap/releases/tag/v0.3"><i></i> FrameTap 0.3 <span>Release notes ↗</span></a>
+<h1>Record your Mac.<br><em>Zoom on click.</em></h1>
+<p>Capture your screen with system audio. FrameTap turns clicks into smooth close-ups you can adjust in the built-in editor.</p>
+<a class="download" href="https://github.com/ishuu-me/frametap/releases/download/v0.3/FrameTap-0.3.dmg"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download for Mac</a>
+<small>macOS 15+ · Apple silicon and Intel</small>
+<a class="install" href="#install">Installation instructions</a>
+</div>
+<div class="demo">
+<button class="shot" aria-label="Enlarge screenshot"><img id="preview" src="images/recorder.png" alt="FrameTap recorder with display, window and area capture options" fetchpriority="high"></button>
+<div class="switch" role="group" aria-label="App screenshots"><button aria-pressed="true">Recorder</button><button aria-pressed="false">Editor</button></div>
+</div>
+</section>
+<section id="guide">
+<h2>From first click to final cut</h2>
+<div class="steps">
+<article><b>01</b><h3>Choose the frame</h3><p>Pick a display, a window or an area. Press <kbd>⌘ ⇧ 2</kbd> to start or stop. Pause and resume with <kbd>⌘ ⇧ P</kbd>.</p></article>
+<article><b>02</b><h3>Follow the clicks</h3><p>Enable Auto zoom &amp; cursor before recording. In the editor, drag a zoom to change its timing or add a close-up wherever you need one.</p><button id="showEditor">See the editor ↗</button></article>
+<article><b>03</b><h3>Export a copy</h3><p>Trim the start and end, then export a new MP4. Choose HEVC for smaller files. The original recording stays untouched.</p></article>
+</div>
+</section>
+<section id="faq">
+<h2>Common questions</h2>
+<div>
+<details id="install"><summary>How do I install FrameTap?</summary><p>Open the DMG and drag FrameTap into Applications. This build is locally signed and has no Apple notarization, so macOS may block it. You can also <a href="https://github.com/ishuu-me/frametap#build-from-source">build from source</a>. Allow FrameTap under System Settings → Privacy &amp; Security → Screen &amp; System Audio Recording. Relaunch if prompted.</p></details>
+<details><summary>What audio gets recorded?</summary><p>The microphone stays off. Display and area capture include system sound. Window capture can include audio from other windows of the selected app.</p></details>
+<details><summary>Can I record in 4K or HDR?</summary><p>Choose 720p, 1080p, 1440p or 2160p (4K UHD) at 30 or 60 fps. Resolution depends on the source. HDR uses HEVC and requires compatible hardware and content.</p></details>
+<details><summary>Where are my recordings and cursor data?</summary><p>Look in ~/Movies/FrameTap unless you chose another folder. The original MP4 hides the pointer. Auto zoom saves positions and click times in a companion .cursor.jsonl file. Keep both files together for editing and share just the exported MP4.</p></details>
+</div>
+</section>
+</main>
+<footer><a href="https://ishuu.me">Made by Y Eswar ↗</a><a href="https://github.com/ishuu-me/frametap/releases">All releases ↗</a></footer>
+<dialog aria-label="Full screenshot"><button aria-label="Close screenshot">×</button><img alt=""></dialog>
+<script src="site.js"></script>
+</body></html>
