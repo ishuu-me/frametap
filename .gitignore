@@ -1,0 +1,6 @@
+.DS_Store
+Release/
+.build/
+*.mp4
+*.cursor.jsonl
+*.wav

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleExecutable</key>
+	<string>FrameTap</string>
+	<key>CFBundleIconFile</key>
+	<string>FrameTap</string>
+	<key>CFBundleIdentifier</key>
+	<string>me.ishuu.frametap</string>
+	<key>CFBundleName</key>
+	<string>FrameTap</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.3</string>
+	<key>CFBundleVersion</key>
+	<string>3</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>15.0</string>
+	<key>NSAudioCaptureUsageDescription</key>
+	<string>Record your Mac’s system sound with your screen when you start a recording.</string>
+	<key>NSScreenCaptureUsageDescription</key>
+	<string>Record the selected display, window or area and system audio into an MP4 in your chosen folder.</string>
+</dict>
+</plist>
